@@ -53,8 +53,8 @@ plt.legend()
 plt.title("Univariate Linear Regression")
 plt.show()
 
-Developed by:Nevathitha.N
-RegisterNumber:212224230185
+Developed by:mohan raj P
+RegisterNumber:212225060163
 ```
 
 ## Output:
